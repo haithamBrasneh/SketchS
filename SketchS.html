@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SketchS-A drafting Tool For Researchers</title>
+    <link rel="stylesheet" href="panelsStyle.css">
+    
+</head>
+<body>
+    <div id="left-panel">
+        <button id="select-tool-btn">Selection Tool</button>
+        <button id="delete-btn">Delete</button>
+        <button id="line-tool-btn">LINE</button>
+        <button id="circle-tool-btn">Circle</button>
+        
+    </div>
+    <div id="main-canvas">
+        <svg id="sketch-canvas" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+    
+                <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f1f1f1" stroke-width="1"/>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+    </div>
+    <div id="right-panel">
+        <div>
+            <input id="grid-size">
+            <button onclick="changeGridSize()">Change grid</button>
+            Strock Color <input type="color" id="line-color-picker">
+        </div>
+    </div>
+    <script src="core_code.js"></script>
+</body>
+</html>
